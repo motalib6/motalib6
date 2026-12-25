@@ -1,0 +1,9 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050706"/><stop offset="0.6" stop-color="#0d1a12"/><stop offset="1" stop-color="#123524"/></linearGradient></defs>
+<rect width="1200" height="300" fill="url(#g)"/>
+<circle cx="1050" cy="60" r="140" fill="#B7FF00" opacity="0.08"/><circle cx="120" cy="260" r="100" fill="#00E5FF" opacity="0.07"/>
+<text x="60" y="115" font-family="Segoe UI,Arial" font-size="58" font-weight="800" fill="#ffffff">SK MOTALIB</text>
+<text x="62" y="165" font-family="Segoe UI,Arial" font-size="28" fill="#B7FF00">AI / ML • Frontend • Hackathon Builder</text>
+<text x="62" y="210" font-family="Segoe UI,Arial" font-size="20" fill="#c9d1d9">B.Tech CSE (AI &amp; ML) · Gandhi Engineering College, Bhubaneswar · 2028</text>
+<rect x="60" y="235" width="180" height="6" rx="3" fill="#B7FF00"/>
+</svg>
